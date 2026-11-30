@@ -656,7 +656,7 @@
     "acceptance:candidate": "node --disable-warning=ExperimentalWarning scripts/release/candidate-acceptance.ts"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/vscode": "1.90.0",
     "@vscode/test-electron": "3.1.0",
     "@vscode/vsce": "4.1.1",
